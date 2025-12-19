@@ -1,0 +1,9 @@
+.env
+session.session
+output/*
+lib64/*
+lib/*
+include/*
+bin/*
+.venv/*
+lib64
